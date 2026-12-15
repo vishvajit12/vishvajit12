@@ -86,18 +86,6 @@ Drag-and-drop workflow builder with event sourcing, crash recovery, a custom rep
 <sub>December 2026 snapshot · <a href="https://leetcode.com/u/vishvajit_s12/">View current LeetCode profile</a></sub>
 </div>
 
-<h3 align="center"><i>Beyond the code</i></h3>
-
----
-
-<div align="center">
-
-DSA Launchpad coordinator — 200+ participants<br/>
-NPTEL Understanding Incubation and Entrepreneurship — 100% score<br/>
-Kabaddi Gold Medalist — CSE Department
-
-</div>
-
 ---
 
 <div align="center"><sub>BUILD · LEARN · ITERATE</sub></div>
