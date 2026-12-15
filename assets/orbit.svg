@@ -1,1 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="190" height="190" viewBox="0 0 190 190"><rect width="190" height="190" rx="3" fill="#080808"/><g fill="#D8D1CC"><circle cx="20" cy="35" r="1"/><circle cx="154" cy="27" r="1"/><circle cx="165" cy="130" r="1.3"/><circle cx="41" cy="153" r="1"/><circle cx="105" cy="17" r=".7"/><circle cx="12" cy="99" r=".8"/><circle cx="137" cy="169" r=".8"/></g><ellipse cx="95" cy="96" rx="77" ry="25" transform="rotate(-35 95 96)" fill="none" stroke="#333" stroke-dasharray="3 6"/><g transform="translate(95 88)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="5s" repeatCount="indefinite"/><g transform="rotate(-13)"><rect x="-20" y="-43" width="40" height="33" rx="14" fill="#EAE6E3" stroke="#777"/><rect x="-14" y="-37" width="28" height="21" rx="8" fill="#161212"/><circle cx="-5" cy="-27" r="2" fill="#F5F3F1"/><circle cx="5" cy="-27" r="2" fill="#F5F3F1"/><rect x="-14" y="-7" width="28" height="31" rx="7" fill="#D8D1CC"/><rect x="-8" y="0" width="16" height="9" rx="2" fill="#333"/><path d="M-15 0L-30 10 -38 1M15 0L30 -13 36 -9M-8 24L-14 39M8 24L17 35" stroke="#EAE6E3" stroke-width="8" stroke-linecap="round" fill="none"/></g></g></g><text x="95" y="173" text-anchor="middle" font-family="monospace" font-size="9" fill="#8B8787">JARVIS / IN ORBIT</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240"><defs>
+<radialGradient id="bg"><stop stop-color="#252525"/><stop offset="1" stop-color="#050505"/></radialGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2=".8"><stop stop-color="#676767"/><stop offset=".18" stop-color="#f1efed"/><stop offset=".37" stop-color="#bcbab8"/><stop offset=".57" stop-color="#565656"/><stop offset=".8" stop-color="#d8d6d3"/><stop offset="1" stop-color="#292929"/></linearGradient>
+<linearGradient id="dark" x2="1" y2="1"><stop stop-color="#626262"/><stop offset=".4" stop-color="#181818"/><stop offset="1" stop-color="#050505"/></linearGradient>
+<radialGradient id="core"><stop stop-color="#ffffff"/><stop offset=".35" stop-color="#eae6e3"/><stop offset=".7" stop-color="#777"/><stop offset="1" stop-color="#111"/></radialGradient>
+<filter id="glow"><feGaussianBlur stdDeviation="2"/></filter>
+</defs><rect width="240" height="240" rx="3" fill="url(#bg)"/><g fill="#ccc" opacity=".6"><circle cx="19" cy="31" r=".8"/><circle cx="197" cy="24" r="1"/><circle cx="216" cy="100" r=".8"/><circle cx="31" cy="170" r=".8"/><circle cx="186" cy="188" r="1"/><circle cx="74" cy="18" r=".6"/><circle cx="12" cy="107" r=".7"/><circle cx="226" cy="181" r=".6"/></g><ellipse cx="120" cy="205" rx="59" ry="5" fill="#aaa" opacity=".12" filter="url(#glow)"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="5s" repeatCount="indefinite"/>
+<!-- mechanical neck and joints -->
+<g stroke="#090909" stroke-width="1.3"><path d="M110 81h20l4 16h-28z" fill="url(#dark)"/><path d="M105 88h30M107 92h26" stroke="#aaa"/>
+<!-- torso -->
+<path d="M92 93 108 88 120 96 132 88 148 93 158 111 145 139 137 150H103L95 139 82 111Z" fill="url(#metal)"/>
+<path d="M92 96 107 94 120 106 133 94 148 96 143 114 120 125 97 114Z" fill="url(#dark)"/>
+<path d="M96 100 108 99 120 109 132 99 144 100 139 111 120 119 101 111Z" fill="url(#metal)"/>
+<circle cx="120" cy="112" r="10" fill="#171717" stroke="#999"/><circle cx="120" cy="112" r="6" fill="#eae6e3" filter="url(#glow)"/><circle cx="120" cy="112" r="4.5" fill="#fff"/>
+<path d="M101 126 120 132 139 126 135 142 105 142Z" fill="url(#dark)"/><path d="M106 134h28M109 139h22" stroke="#888"/>
+<path d="M104 148h32l8 13-11 11h-26l-11-11z" fill="url(#metal)"/><path d="M110 151h20l-3 12h-14z" fill="url(#dark)"/>
+<!-- arms -->
+<circle cx="80" cy="108" r="12" fill="url(#dark)"/><path d="M85 94 73 94 65 105 72 117 86 113 91 103Z" fill="url(#metal)"/>
+<path d="M69 116 60 136 67 145 78 137 84 118Z" fill="url(#metal)"/><circle cx="65" cy="143" r="7" fill="url(#dark)"/>
+<path d="M61 145 46 166 53 173 68 163 73 149Z" fill="url(#metal)"/><path d="M48 170 43 178 48 184 57 179 59 171" fill="url(#dark)"/>
+<circle cx="160" cy="108" r="12" fill="url(#dark)"/><path d="M155 94 167 94 175 105 168 117 154 113 149 103Z" fill="url(#metal)"/>
+<path d="M168 116 177 134 170 144 159 137 156 118Z" fill="url(#metal)"/><circle cx="175" cy="142" r="7" fill="url(#dark)"/>
+<path d="M179 140 193 123 200 127 191 147 178 153Z" fill="url(#metal)"/><path d="M193 125 197 115 203 113 208 118 202 129" fill="url(#dark)"/>
+<!-- legs -->
+<path d="M101 165 118 170 113 184 105 190 93 184Z" fill="url(#metal)"/><circle cx="103" cy="186" r="7" fill="url(#dark)"/><path d="M96 188 110 189 106 202 90 203 91 197Z" fill="url(#metal)"/>
+<path d="M139 165 122 170 127 184 135 190 147 184Z" fill="url(#metal)"/><circle cx="137" cy="186" r="7" fill="url(#dark)"/><path d="M144 188 130 189 134 202 150 203 149 197Z" fill="url(#metal)"/>
+<!-- armored humanoid helmet -->
+<path d="M91 43 103 28 120 23 137 28 149 43 152 61 145 77 132 87H108L95 77 88 61Z" fill="url(#metal)"/>
+<path d="M104 31 120 27 136 31 140 41 132 47H108L100 41Z" fill="#b9b7b5"/><path d="M91 47 98 42 105 49 120 51 135 49 142 42 149 47 146 63 138 72 133 83H107L102 72 94 63Z" fill="url(#dark)"/>
+<path d="M98 48 110 51 120 55 130 51 142 48 140 61 132 65 128 76 112 76 108 65 100 61Z" fill="url(#metal)"/>
+<path d="M99 54 115 58 111 62 101 59ZM141 54 125 58 129 62 139 59Z" fill="#fff" filter="url(#glow)"/>
+<path d="M99 54 115 58 111 61 101 58ZM141 54 125 58 129 61 139 58Z" fill="#fff" stroke="none"/>
+<path d="M120 58 116 69 124 69Z" fill="#555" stroke="none"/><path d="M109 74 120 77 131 74 128 81H112Z" fill="#282828"/><path d="M94 49 91 60 96 70M146 49 149 60 144 70" fill="none" stroke="#ddd" opacity=".6"/>
+</g></g><text x="120" y="226" text-anchor="middle" fill="#9b9997" font-family="monospace" font-size="9" letter-spacing="3">J A R V I S</text></svg>
