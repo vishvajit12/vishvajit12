@@ -1,85 +1,103 @@
 <div align="center">
-  <img src="./assets/robo-banner.svg" width="100%" alt="Vishvajit Shinde — animated RoboVerse developer banner" />
-
-  <a href="https://github.com/vishvajit12"><img alt="GitHub" src="https://img.shields.io/badge/GITHUB-vishvajit12-161212?style=for-the-badge&logo=github&logoColor=F5F3F1"/></a>
-  <a href="https://leetcode.com/u/JARVIS_vs/"><img alt="LeetCode" src="https://img.shields.io/badge/LEETCODE-JARVIS__vs-161212?style=for-the-badge&logo=leetcode&logoColor=F5F3F1"/></a>
-</div>
-
-## 01 / About me
-
-Hi there 👋 I'm Vishvajit Shinde, a B.Tech Computer Science and Engineering student at Walchand College of Engineering, Sangli.
-
-I enjoy building full-stack applications, exploring AI-powered developer tools and solving algorithmic problems. Currently, I'm focused on software development, data structures and algorithms, and building practical projects.
-
-## 02 / Technology stack
-
-<div align="center">
-
-**Languages**
-
-<img alt="C++" src="https://img.shields.io/badge/C%2B%2B-161212?style=for-the-badge&logo=cplusplus&logoColor=F5F3F1"/>
-<img alt="Python" src="https://img.shields.io/badge/Python-161212?style=for-the-badge&logo=python&logoColor=F5F3F1"/>
-<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-161212?style=for-the-badge&logo=javascript&logoColor=F5F3F1"/>
-
-**Development & databases**
-
-<img alt="React" src="https://img.shields.io/badge/React-EAE6E3?style=for-the-badge&logo=react&logoColor=161212"/>
-<img alt="Node.js" src="https://img.shields.io/badge/Node.js-EAE6E3?style=for-the-badge&logo=nodedotjs&logoColor=161212"/>
-<img alt="Express" src="https://img.shields.io/badge/Express-EAE6E3?style=for-the-badge&logo=express&logoColor=161212"/>
-<img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-EAE6E3?style=for-the-badge&logo=mongodb&logoColor=161212"/>
-<img alt="MySQL" src="https://img.shields.io/badge/MySQL-EAE6E3?style=for-the-badge&logo=mysql&logoColor=161212"/>
-<img alt="Redis" src="https://img.shields.io/badge/Redis-EAE6E3?style=for-the-badge&logo=redis&logoColor=161212"/>
-
-**Tools**
-
-<img alt="Git" src="https://img.shields.io/badge/Git-D8D1CC?style=for-the-badge&logo=git&logoColor=161212"/>
-<img alt="GitHub" src="https://img.shields.io/badge/GitHub-D8D1CC?style=for-the-badge&logo=github&logoColor=161212"/>
-<img alt="Docker" src="https://img.shields.io/badge/Docker-D8D1CC?style=for-the-badge&logo=docker&logoColor=161212"/>
-<img alt="Linux" src="https://img.shields.io/badge/Linux-D8D1CC?style=for-the-badge&logo=linux&logoColor=161212"/>
-
-</div>
-
-## 03 / Selected projects
-
-| Project | Description |
-| :--- | :--- |
-| [**FlowEngine**](https://github.com/vishvajit12/FlowEngine) | Visual durable workflow automation engine for AI applications. |
-| [**AlgoVision**](https://github.com/vishvajit12/AlgoVision) | Animated visual explanations of coding problems and algorithms. |
-| [**AdVia**](https://github.com/vishvajit12/AdVia) | Full-stack platform for transit advertising. |
-
-## 04 / Developer activity
-
-<div align="center">
-  <img width="49%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=vishvajit12&amp;show_icons=true&amp;hide_border=false&amp;bg_color=F5F3F1&amp;border_color=D8D1CC&amp;title_color=111111&amp;text_color=6C6A6A&amp;icon_color=161212"/>
-  <img width="49%" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishvajit12&amp;layout=compact&amp;bg_color=F5F3F1&amp;border_color=D8D1CC&amp;title_color=111111&amp;text_color=6C6A6A"/>
-  <br/>
-  <img width="75%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=vishvajit12&amp;background=F5F3F1&amp;border=D8D1CC&amp;stroke=D8D1CC&amp;ring=161212&amp;fire=161212&amp;currStreakNum=111111&amp;sideNums=111111&amp;currStreakLabel=161212&amp;sideLabels=6C6A6A&amp;dates=6C6A6A"/>
-</div>
-
-## 05 / Problem solving
-
-<div align="center">
-  <a href="https://leetcode.com/u/JARVIS_vs/"><img width="75%" alt="LeetCode statistics" src="https://leetcard.jacoblin.cool/JARVIS_vs?theme=light&amp;font=Ubuntu"/></a>
+<img src="./assets/minimal-landscape.svg" width="100%" alt="Welcome to Vishvajit's GitHub — monochrome mountain landscape"/>
 </div>
 
 ---
 
 <div align="center">
-  <samp>JARVIS // BUILD · LEARN · ITERATE</samp>
+<a href="https://www.linkedin.com/in/vishvajit-shinde/"><img alt="LINKEDIN" src="https://img.shields.io/badge/LINKEDIN-111111?style=flat-square&amp;logo=linkedin&amp;logoColor=EAE6E3"/></a>
+<a href="https://leetcode.com/u/vishvajit_s12/"><img alt="LEETCODE" src="https://img.shields.io/badge/LEETCODE-111111?style=flat-square&amp;logo=leetcode&amp;logoColor=EAE6E3"/></a>
+<a href="https://github.com/vishvajit12"><img alt="GITHUB" src="https://img.shields.io/badge/GITHUB-111111?style=flat-square&amp;logo=github&amp;logoColor=EAE6E3"/></a>
 </div>
 
-<!--
-**vishvajit12/vishvajit12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center"><i>About me</i></h3>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img align="right" width="145" src="./assets/orbit.svg" alt="Animated JARVIS robot floating in space"/>
 
+Hello! I'm **Vishvajit Shivaji Shinde**, a Computer Science and Engineering student who enjoys building software, exploring AI applications and solving algorithmic problems.
+
+- B.Tech CSE at Walchand College of Engineering, Sangli (8.12 CGPA)
+- Python Developer Intern at Infoyashonand Technology Pvt. Ltd.
+- Web Development Intern at IINNFOKIDA Solution Pvt. Ltd.
+- Assistant Public Relations Officer, WCE-ACM Student Chapter
+
+<br clear="right"/>
+
+<h3 align="center"><i>Technologies</i></h3>
+
+---
+
+<div align="center">
+
+<img alt="C++" src="https://img.shields.io/badge/C%2B%2B-111111?style=flat-square&amp;logo=cplusplus&amp;logoColor=EAE6E3"/>
+<img alt="Python" src="https://img.shields.io/badge/Python-111111?style=flat-square&amp;logo=python&amp;logoColor=EAE6E3"/>
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-111111?style=flat-square&amp;logo=javascript&amp;logoColor=EAE6E3"/>
+<img alt="SQL" src="https://img.shields.io/badge/SQL-111111?style=flat-square&amp;logo=mysql&amp;logoColor=EAE6E3"/>
+<img alt="HTML5" src="https://img.shields.io/badge/HTML5-111111?style=flat-square&amp;logo=html5&amp;logoColor=EAE6E3"/>
+<img alt="CSS3" src="https://img.shields.io/badge/CSS3-111111?style=flat-square&amp;logo=css&amp;logoColor=EAE6E3"/>
+<img alt="React" src="https://img.shields.io/badge/React-111111?style=flat-square&amp;logo=react&amp;logoColor=EAE6E3"/>
+<img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-111111?style=flat-square&amp;logo=tailwindcss&amp;logoColor=EAE6E3"/>
+<br/>
+<img alt="Node.js" src="https://img.shields.io/badge/Node.js-111111?style=flat-square&amp;logo=nodedotjs&amp;logoColor=EAE6E3"/>
+<img alt="Express" src="https://img.shields.io/badge/Express-111111?style=flat-square&amp;logo=express&amp;logoColor=EAE6E3"/>
+<img alt="Socket.io" src="https://img.shields.io/badge/Socket.io-111111?style=flat-square&amp;logo=socketdotio&amp;logoColor=EAE6E3"/>
+<img alt="MySQL" src="https://img.shields.io/badge/MySQL-111111?style=flat-square&amp;logo=mysql&amp;logoColor=EAE6E3"/>
+<img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-111111?style=flat-square&amp;logo=mongodb&amp;logoColor=EAE6E3"/>
+<img alt="Redis" src="https://img.shields.io/badge/Redis-111111?style=flat-square&amp;logo=redis&amp;logoColor=EAE6E3"/>
+<br/>
+<img alt="Git" src="https://img.shields.io/badge/Git-111111?style=flat-square&amp;logo=git&amp;logoColor=EAE6E3"/>
+<img alt="GitHub" src="https://img.shields.io/badge/GitHub-111111?style=flat-square&amp;logo=github&amp;logoColor=EAE6E3"/>
+<img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-111111?style=flat-square&amp;logo=visualstudiocode&amp;logoColor=EAE6E3"/>
+<img alt="Docker" src="https://img.shields.io/badge/Docker-111111?style=flat-square&amp;logo=docker&amp;logoColor=EAE6E3"/>
+
+<sub>Data Structures · Algorithms · OOP · Operating Systems · DBMS</sub>
+
+</div>
+
+<h3 align="center"><i>Selected projects</i></h3>
+
+---
+
+**[AlgoVision](https://github.com/vishvajit12/AlgoVision)** — Visual Algorithm Learning Platform  
+Interactive DSA animations for LeetCode and CodeChef, with a custom animation engine, playback controls, multiple test cases and AI-generated visualizations. 35+ problems animated; 70+ visitors.
+
+**[FlowEngine](https://github.com/vishvajit12/FlowEngine)** — Visual Durable Workflow Engine for AI Applications  
+Drag-and-drop workflow builder with event sourcing, crash recovery, a custom replay engine, Redis/BullMQ orchestration, Socket.io monitoring and AES-256-GCM credential encryption.
+
+<h3 align="center"><i>Statistics</i></h3>
+
+---
+
+<div align="center">
+<img width="49%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=vishvajit12&amp;show_icons=true&amp;bg_color=0b0b0b&amp;border_color=6C6A6A&amp;title_color=EAE6E3&amp;text_color=D8D1CC&amp;icon_color=EAE6E3&amp;hide_border=false&amp;border_radius=3"/>
+<img width="49%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=vishvajit12&amp;background=0b0b0b&amp;border=6C6A6A&amp;stroke=6C6A6A&amp;ring=EAE6E3&amp;fire=EAE6E3&amp;currStreakNum=EAE6E3&amp;sideNums=EAE6E3&amp;currStreakLabel=D8D1CC&amp;sideLabels=D8D1CC&amp;dates=8B8787&amp;border_radius=3"/>
+<br/>
+<img width="100%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=vishvajit12&amp;bg_color=0b0b0b&amp;color=EAE6E3&amp;line=EAE6E3&amp;point=F5F3F1&amp;area=true&amp;area_color=6C6A6A&amp;hide_border=false&amp;border_color=6C6A6A&amp;radius=3"/>
+</div>
+
+<h3 align="center"><i>Problem solving</i></h3>
+
+---
+
+<div align="center">
+<a href="https://leetcode.com/u/vishvajit_s12/"><img width="100%" src="./assets/leetcode-snapshot.svg" alt="LeetCode snapshot: 158 solved, 88 easy, 67 medium, 3 hard; 216 submissions, 77 active days, maximum streak 15, 50 Days Badge 2026"/></a>
+<sub>December 2026 snapshot · <a href="https://leetcode.com/u/vishvajit_s12/">View current LeetCode profile</a></sub>
+</div>
+
+<h3 align="center"><i>Beyond the code</i></h3>
+
+---
+
+<div align="center">
+
+DSA Launchpad coordinator — 200+ participants<br/>
+NPTEL Understanding Incubation and Entrepreneurship — 100% score<br/>
+Kabaddi Gold Medalist — CSE Department
+
+</div>
+
+---
+
+<div align="center"><sub>BUILD · LEARN · ITERATE</sub></div>
