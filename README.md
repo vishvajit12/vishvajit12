@@ -60,11 +60,32 @@ Hello! I'm **Vishvajit Shivaji Shinde**, a Computer Science and Engineering stud
 
 ---
 
-**[AlgoVision](https://github.com/vishvajit12/AlgoVision)** — Visual Algorithm Learning Platform  
-Interactive DSA animations for LeetCode and CodeChef, with a custom animation engine, playback controls, multiple test cases and AI-generated visualizations. 35+ problems animated; 70+ visitors.
+### [AlgoVision ↗](https://github.com/vishvajit12/AlgoVision)
 
-**[FlowEngine](https://github.com/vishvajit12/FlowEngine)** — Visual Durable Workflow Engine for AI Applications  
+**Visual Algorithm Learning Platform**
+
+Interactive DSA animations for LeetCode and CodeChef, with a custom animation engine, playback controls, multiple test cases and AI-generated visualizations.
+
+**35+** problems animated · **70+** visitors
+
+`React` `Tailwind CSS` `JavaScript` `Vercel`
+
+### [FlowEngine ↗](https://github.com/vishvajit12/FlowEngine)
+
+**Visual Durable Workflow Engine for AI Applications**
+
 Drag-and-drop workflow builder with event sourcing, crash recovery, a custom replay engine, Redis/BullMQ orchestration, Socket.io monitoring and AES-256-GCM credential encryption.
+
+`React` `Node.js` `MongoDB` `Redis` `BullMQ` `Socket.io`
+
+<h3 align="center"><i>Problem solving</i></h3>
+
+---
+
+<div align="center">
+<a href="https://leetcode.com/u/vishvajit_s12/"><img width="100%" src="./assets/leetcode-snapshot.svg" alt="LeetCode: 166 solved (90 easy, 72 medium, 4 hard), rank 1,106,321, 224 submissions in the past year, 82 active days, all-time maximum streak 17 days, 50 Days Badge 2026"/></a>
+<sub>Verified 31 December 2026 · <a href="https://leetcode.com/u/vishvajit_s12/">View live LeetCode profile ↗</a></sub>
+</div>
 
 <h3 align="center"><i>Statistics</i></h3>
 
@@ -75,15 +96,6 @@ Drag-and-drop workflow builder with event sourcing, crash recovery, a custom rep
 <img width="49%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=vishvajit12&amp;background=0b0b0b&amp;border=6C6A6A&amp;stroke=6C6A6A&amp;ring=EAE6E3&amp;fire=EAE6E3&amp;currStreakNum=EAE6E3&amp;sideNums=EAE6E3&amp;currStreakLabel=D8D1CC&amp;sideLabels=D8D1CC&amp;dates=8B8787&amp;border_radius=3"/>
 <br/>
 <img width="100%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=vishvajit12&amp;bg_color=0b0b0b&amp;color=EAE6E3&amp;line=EAE6E3&amp;point=F5F3F1&amp;area=true&amp;area_color=6C6A6A&amp;hide_border=false&amp;border_color=6C6A6A&amp;radius=3"/>
-</div>
-
-<h3 align="center"><i>Problem solving</i></h3>
-
----
-
-<div align="center">
-<a href="https://leetcode.com/u/vishvajit_s12/"><img width="100%" src="./assets/leetcode-snapshot.svg" alt="LeetCode snapshot: 158 solved, 88 easy, 67 medium, 3 hard; 216 submissions, 77 active days, maximum streak 15, 50 Days Badge 2026"/></a>
-<sub>December 2026 snapshot · <a href="https://leetcode.com/u/vishvajit_s12/">View current LeetCode profile</a></sub>
 </div>
 
 ---
